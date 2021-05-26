@@ -1,4 +1,4 @@
-# Initilization
+# Initialization
 After installed Unity_framework, you will be able to init PathTool like this : 
 ![InitPathTools](https://github.com/OlivierArgentieri/Unity_Framework/blob/master/Gifs/PathTool/InitPathTools.gif)
 
