@@ -1,4 +1,4 @@
-#Basic Player Behaviours
+# Basic Player Behaviours
 
 FPS : 
 ![fps](https://github.com/OlivierArgentieri/Unity_Framework/blob/master/Gifs/BasicPlayerBehaviour/FPSBehaviour.gif)
